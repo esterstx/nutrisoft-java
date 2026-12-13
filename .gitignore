@@ -1,0 +1,16 @@
+# NetBeans: configurações locais
+/nbproject/private/
+
+# Artefatos gerados
+/build/
+/dist/
+/target/
+*.class
+*.jar
+
+# Arquivos locais
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
